@@ -20,6 +20,11 @@ export default defineUserConfig({
     navbar,
     notes,
 
+    footer: {
+      copyright: 'MIT Licensed | Copyright © 2026 zhaoxi-scut<br>' +
+        '<a href="https://beian.miit.gov.cn/">粤ICP备2026194631号</a>',
+    },
+
     plugins: {
       shiki: {
         languages: ['bash', 'json', 'cmake', 'cpp', 'makefile', 'shell', 'python']

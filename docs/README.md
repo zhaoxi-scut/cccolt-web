@@ -37,6 +37,4 @@ config:
         title: 技术知识
         icon: 🛠
         details: 编程语言、工具库、算法等相关技术教程
-
-footer: MIT Licensed | Copyright © 2026 zhaoxi-scut
 ---
