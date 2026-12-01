@@ -30,11 +30,8 @@ config:
         details: 代码、制品、内网穿透与云端开发服务入口
         link: /projects/hosting/
       -
-        title: 科学上网
-        icon: 🌐
-        details: 涵盖 V2ray、Clash 客户端的科学上网订阅地址
-      -
         title: 技术知识
         icon: 🛠
         details: 编程语言、工具库、算法等相关技术教程
+        link: /tutorial/
 ---
